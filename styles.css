@@ -150,15 +150,26 @@ em { font-style: italic; color: var(--gold); }
   height: var(--header-h);
   display: flex;
   align-items: center;
-  transition: background 0.35s, border-color 0.35s, backdrop-filter 0.35s;
+  transition: border-color 0.35s;
   border-bottom: 1px solid transparent;
 }
-.header.is-scrolled {
+/* The frosted background lives on a pseudo-element. Putting backdrop-filter on
+   .header itself would make it the containing block for the fixed mobile menu
+   (.nav) and shrink the menu to the header's height once the page is scrolled. */
+.header::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 -1px 0;
+  z-index: -1;
   background: rgba(10, 10, 10, 0.88);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border-color: var(--border);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s;
 }
+.header.is-scrolled::before { opacity: 1; }
+.header.is-scrolled { border-color: var(--border); }
 .header__inner { display: flex; align-items: center; justify-content: space-between; }
 
 .logo {
@@ -385,8 +396,11 @@ em { font-style: italic; color: var(--gold); }
 .footer__links a:hover { color: var(--gold); }
 
 /* ---------- 9. ANIMATIONS ---------- */
-.reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.9s var(--ease), transform 0.9s var(--ease); }
-.reveal.is-visible { opacity: 1; transform: none; }
+/* Content is visible by default. It is only hidden for the reveal animation when
+   the inline script in <head> has added .js to <html> (so JavaScript is running),
+   and it is un-hidden again if main.js fails to load (.reveal-failed). */
+.reveal { transition: opacity 0.9s var(--ease), transform 0.9s var(--ease); }
+.js:not(.reveal-failed) .reveal:not(.is-visible) { opacity: 0; transform: translateY(28px); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
