@@ -75,6 +75,8 @@
   } else {
     revealEls.forEach((el) => el.classList.add("is-visible"));
   }
+  // Tell the <head> fail-safe that the reveal logic is running (otherwise it shows all content).
+  document.documentElement.classList.add("reveal-ready");
 
   /* ---------- 6. ANIMATED COUNTERS ---------- */
   const counters = $$("[data-count]");
@@ -96,6 +98,10 @@
   };
 
   if ("IntersectionObserver" in window) {
+    // The HTML holds the final numbers (so they show without JavaScript);
+    // start the count-up from 0 here when the animation will run.
+    if (!reduceMotion) counters.forEach((c) => { c.textContent = "0"; });
+
     const counterObserver = new IntersectionObserver((entries, obs) => {
       entries.forEach((entry) => {
         if (!entry.isIntersecting) return;
