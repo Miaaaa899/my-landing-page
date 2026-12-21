@@ -1,138 +1,287 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURUM — Premium Business Solutions</title>
+  <meta name="description" content="Aurum is a premium consultancy helping ambitious businesses grow with strategy, branding and performance marketing.">
+  <meta name="theme-color" content="#0a0a0a">
 
-<title>M Found 4u | Official Website</title>
+  <!-- Fonts: swap here (and in css/styles.css --font-display / --font-body) to change typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-<style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 25px;
-  font-family: Arial, sans-serif;
-  color: #fff;
-  background:
-    radial-gradient(circle at top, #594321, transparent 45%),
-    linear-gradient(135deg, #090909, #21190f, #080808);
-}
-
-.container {
-  width: 100%;
-  max-width: 480px;
-  padding: 55px 30px;
-  text-align: center;
-  border: 1px solid #b99a61;
-  border-radius: 18px;
-  background: rgba(15, 15, 15, 0.92);
-  box-shadow: 0 15px 60px rgba(0,0,0,.6);
-}
-
-.brand {
-  color: #dfc28b;
-  font-size: 36px;
-  font-weight: bold;
-  letter-spacing: 2px;
-  margin-bottom: 12px;
-}
-
-.line {
-  width: 65px;
-  height: 2px;
-  background: #c9a66b;
-  margin: 25px auto;
-}
-
-h2 {
-  font-size: 22px;
-  margin-bottom: 18px;
-}
-
-.description {
-  color: #c8c1b5;
-  font-size: 14px;
-  line-height: 1.8;
-}
-
-.destination {
-  margin-top: 25px;
-  padding: 15px;
-  border: 1px solid #75603d;
-  border-radius: 8px;
-  color: #dfc28b;
-  font-size: 13px;
-  overflow-wrap: anywhere;
-}
-
-.button {
-  display: block;
-  margin-top: 25px;
-  padding: 16px;
-  border-radius: 8px;
-  background: linear-gradient(90deg, #a77d3e, #ead29b);
-  color: #17120b;
-  font-weight: bold;
-  text-decoration: none;
-  letter-spacing: 1px;
-}
-
-.button:hover {
-  opacity: .85;
-}
-
-.footer {
-  margin-top: 30px;
-  color: #8e887d;
-  font-size: 11px;
-  line-height: 1.8;
-}
-</style>
+  <link rel="stylesheet" href="css/styles.css">
 </head>
-
 <body>
 
-<div class="container">
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo" aria-label="Aurum home">AUR<span>U</span>M</a>
 
-  <div class="brand">M FOUND 4U</div>
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="#services" class="nav__link">Services</a></li>
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#process" class="nav__link">Process</a></li>
+          <li><a href="#testimonials" class="nav__link">Clients</a></li>
+          <li><a href="#faq" class="nav__link">FAQ</a></li>
+        </ul>
+        <a href="#contact" class="btn btn--gold btn--sm nav__cta">Book a Consultation</a>
+      </nav>
 
-  <div class="line"></div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
 
-  <h2>Official Website Information</h2>
+  <main>
 
-  <p class="description">
-    Welcome to M Found 4u.
-    This page provides access to our official
-    online gaming website.
-  </p>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <p class="eyebrow reveal">Strategy · Branding · Growth</p>
+        <h1 class="hero__title reveal">Elevate your business to <em>extraordinary</em>.</h1>
+        <p class="hero__text reveal">We partner with ambitious brands to build refined identities, high-performing campaigns and lasting growth — with the discretion and craft of a private firm.</p>
+        <div class="hero__actions reveal">
+          <a href="#contact" class="btn btn--gold">Start Your Journey</a>
+          <a href="#services" class="btn btn--outline">Explore Services</a>
+        </div>
 
-  <div class="destination">
-    Destination:<br>
-    https://mfun66.best/?aff=ads
-  </div>
+        <ul class="stats reveal">
+          <li class="stats__item">
+            <span class="stats__number" data-count="250" data-suffix="+">0</span>
+            <span class="stats__label">Projects Delivered</span>
+          </li>
+          <li class="stats__item">
+            <span class="stats__number" data-count="98" data-suffix="%">0</span>
+            <span class="stats__label">Client Retention</span>
+          </li>
+          <li class="stats__item">
+            <span class="stats__number" data-count="12" data-suffix="">0</span>
+            <span class="stats__label">Years of Experience</span>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-  <a class="button"
-     href="https://mfun66.best/?aff=ads"
-     target="_blank"
-     rel="noopener noreferrer">
-     VISIT OFFICIAL WEBSITE
-  </a>
+    <!-- ============ SERVICES ============ -->
+    <section class="section" id="services">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">What We Do</p>
+          <h2 class="section__title">Services crafted for <em>growth</em></h2>
+          <p class="section__lead">A focused set of disciplines, delivered end to end by a small team of specialists.</p>
+        </header>
 
-  <div class="footer">
-    Please review the destination website and its terms
-    before proceeding. Access only where legally permitted.
-  </div>
+        <div class="grid grid--3">
+          <article class="card reveal">
+            <span class="card__icon" aria-hidden="true">01</span>
+            <h3 class="card__title">Brand Strategy</h3>
+            <p class="card__text">Positioning, messaging and identity systems that make your business unmistakable in its market.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon" aria-hidden="true">02</span>
+            <h3 class="card__title">Performance Marketing</h3>
+            <p class="card__text">Data-led paid campaigns across major platforms, built to acquire high-value customers profitably.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon" aria-hidden="true">03</span>
+            <h3 class="card__title">Creative Production</h3>
+            <p class="card__text">Photography, video and ad creatives with a premium finish that stop the scroll and build trust.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon" aria-hidden="true">04</span>
+            <h3 class="card__title">Web &amp; Funnels</h3>
+            <p class="card__text">Fast, elegant websites and landing pages engineered to turn visitors into enquiries.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon" aria-hidden="true">05</span>
+            <h3 class="card__title">Analytics &amp; Insight</h3>
+            <p class="card__text">Clear reporting and tracking so every decision is backed by numbers, not guesswork.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon" aria-hidden="true">06</span>
+            <h3 class="card__title">Private Advisory</h3>
+            <p class="card__text">One-to-one guidance for founders and leadership teams planning their next stage of growth.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-</div>
+    <!-- ============ ABOUT ============ -->
+    <section class="section section--alt" id="about">
+      <div class="container about">
+        <div class="about__content reveal">
+          <p class="eyebrow">Why Aurum</p>
+          <h2 class="section__title">Quiet confidence. <em>Measurable</em> results.</h2>
+          <p class="section__lead">We keep our client list intentionally small so every brand receives senior attention, honest advice and work we are proud to put our name to.</p>
+          <ul class="checklist">
+            <li>Dedicated senior strategist on every account</li>
+            <li>Transparent pricing and monthly reporting</li>
+            <li>No long lock-in contracts — we earn your renewal</li>
+            <li>Strict confidentiality on all client work</li>
+          </ul>
+          <a href="#contact" class="btn btn--gold">Talk to Our Team</a>
+        </div>
 
+        <aside class="about__panel reveal" aria-label="Highlights">
+          <blockquote class="quote">
+            “Design is the silent ambassador of your brand.”
+          </blockquote>
+          <p class="about__panel-note">— The Aurum philosophy</p>
+          <div class="about__badge">
+            <strong>Since 2014</strong>
+            <span>Trusted by growing brands</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section" id="process">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">How We Work</p>
+          <h2 class="section__title">A simple, <em>refined</em> process</h2>
+        </header>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__number">1</span>
+            <h3 class="step__title">Discover</h3>
+            <p class="step__text">We learn your goals, audience and market in a private consultation.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__number">2</span>
+            <h3 class="step__title">Design</h3>
+            <p class="step__text">A tailored strategy and creative direction, presented for your approval.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__number">3</span>
+            <h3 class="step__title">Deliver</h3>
+            <p class="step__text">Launch and execution handled end to end by our specialists.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__number">4</span>
+            <h3 class="step__title">Grow</h3>
+            <p class="step__text">Ongoing optimisation and reporting to scale what works.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section section--alt" id="testimonials">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Client Voices</p>
+          <h2 class="section__title">Trusted by <em>leaders</em></h2>
+        </header>
+
+        <div class="grid grid--3">
+          <figure class="testimonial reveal">
+            <blockquote>Aurum transformed how our brand is perceived. Enquiries doubled within three months and the quality of leads is far higher.</blockquote>
+            <figcaption><strong>Daniel Lim</strong><span>Founder, Lim &amp; Co.</span></figcaption>
+          </figure>
+          <figure class="testimonial reveal">
+            <blockquote>Professional, discreet and genuinely strategic. They feel like an extension of our own leadership team.</blockquote>
+            <figcaption><strong>Sarah Tan</strong><span>Managing Director, Veridian Group</span></figcaption>
+          </figure>
+          <figure class="testimonial reveal">
+            <blockquote>The most polished creative work we have ever commissioned — and the numbers back it up.</blockquote>
+            <figcaption><strong>Marcus Wong</strong><span>CEO, Halcyon Estates</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="container container--narrow">
+        <header class="section__head reveal">
+          <p class="eyebrow">Questions</p>
+          <h2 class="section__title">Frequently <em>asked</em></h2>
+        </header>
+
+        <div class="faq reveal">
+          <details class="faq__item">
+            <summary>What types of businesses do you work with?</summary>
+            <p>We work with established and fast-growing businesses across professional services, property, retail, hospitality and e-commerce.</p>
+          </details>
+          <details class="faq__item">
+            <summary>How soon can we expect results?</summary>
+            <p>Most clients see early momentum within 30–60 days. Larger brand and funnel projects typically show their full impact over a quarter.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Do you require a long-term contract?</summary>
+            <p>No. Our engagements are month to month after the initial setup, so you stay because the work delivers.</p>
+          </details>
+          <details class="faq__item">
+            <summary>What does the first consultation involve?</summary>
+            <p>A complimentary 30-minute private call to understand your goals and outline how we could help. No obligation.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT / CTA ============ -->
+    <section class="section cta" id="contact">
+      <div class="container cta__inner">
+        <div class="cta__content reveal">
+          <p class="eyebrow">Get in Touch</p>
+          <h2 class="section__title">Let’s build something <em>exceptional</em></h2>
+          <p class="section__lead">Book a complimentary consultation. We’ll reply within one business day.</p>
+          <ul class="contact-list">
+            <li><span>Email</span><a href="mailto:hello@yourbrand.com">hello@yourbrand.com</a></li>
+            <li><span>Phone</span><a href="tel:+60123456789">+60 12-345 6789</a></li>
+            <li><span>Hours</span>Mon – Fri, 9:00 – 18:00</li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="contactForm" novalidate>
+          <div class="form__group">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+            <small class="form__error" data-error-for="name"></small>
+          </div>
+          <div class="form__group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+            <small class="form__error" data-error-for="email"></small>
+          </div>
+          <div class="form__group">
+            <label for="phone">Phone / WhatsApp</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel">
+          </div>
+          <div class="form__group">
+            <label for="message">How can we help?</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <small class="form__error" data-error-for="message"></small>
+          </div>
+          <button type="submit" class="btn btn--gold btn--block">Request Consultation</button>
+          <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#home" class="logo logo--sm" aria-label="Back to top">AUR<span>U</span>M</a>
+      <p class="footer__copy">&copy; <span id="year">2026</span> Aurum. All rights reserved.</p>
+      <ul class="footer__links">
+        <li><a href="#">Privacy</a></li>
+        <li><a href="#">Terms</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
